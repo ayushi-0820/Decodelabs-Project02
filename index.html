@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraveIn – Where Every Bite Tells a Story</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-logo">
+      <i class="fa-solid fa-fire"></i> Crave<span>In</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#reserve" class="nav-cta"><i class="fa-regular fa-calendar"></i> Reserve a Table</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#menu" onclick="closeNav()"><i class="fa-solid fa-utensils"></i> Menu</a>
+    <a href="#about" onclick="closeNav()"><i class="fa-solid fa-store"></i> About</a>
+    <a href="#reviews" onclick="closeNav()"><i class="fa-solid fa-star"></i> Reviews</a>
+    <a href="#reserve" onclick="closeNav()">Reserve a Table <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="hero-tag"><span class="dot"></span> Now Open in Your City</div>
+      <h1>Food That<br>Makes You <em>Feel</em><br>Something.</h1>
+      <p>Handcrafted recipes, locally sourced ingredients, and a kitchen obsessed with making your next bite the best one yet.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Explore Menu <i class="fa-solid fa-arrow-down"></i></a>
+        <a href="#reserve" class="btn-outline"><i class="fa-regular fa-calendar"></i> Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="spin-ring"></div>
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Restaurant interior" />
+      </div>
+      <div class="floating-badge badge-1"><i class="fa-solid fa-star"></i> 4.9 Rating</div>
+      <div class="floating-badge badge-2"><i class="fa-solid fa-leaf"></i> 100% Fresh</div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <i class="fa-solid fa-users"></i>
+      <div class="stat-num">12K+</div>
+      <div class="stat-label">Happy Customers</div>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-bowl-food"></i>
+      <div class="stat-num">48</div>
+      <div class="stat-label">Menu Items</div>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-clock-rotate-left"></i>
+      <div class="stat-num">8 Yrs</div>
+      <div class="stat-label">Of Crafting Flavor</div>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-trophy"></i>
+      <div class="stat-num">3</div>
+      <div class="stat-label">City Awards</div>
+    </div>
+  </div>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu-header">
+      <span class="section-tag">Our Specialties</span>
+      <h2 class="section-title">Made Fresh, Served Hot</h2>
+      <p class="section-sub">Every dish is crafted from scratch with ingredients that actually have a story.</p>
+    </div>
+    <div class="filter-pills">
+      <button class="pill active">All</button>
+      <button class="pill"><i class="fa-solid fa-pizza-slice"></i> Pizza</button>
+      <button class="pill"><i class="fa-solid fa-bowl-food"></i> Pasta</button>
+      <button class="pill"><i class="fa-solid fa-leaf"></i> Salads</button>
+      <button class="pill"><i class="fa-solid fa-cake-candles"></i> Desserts</button>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card" style="animation-delay:0.1s">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&q=80" alt="Truffle Margherita" />
+          <span class="card-badge">Chef's Pick</span>
+        </div>
+        <div class="card-body">
+          <h3>Truffle Margherita</h3>
+          <p>Wood-fired base, buffalo mozzarella, fresh basil, and a drizzle of truffle oil.</p>
+          <div class="card-footer">
+            <span class="price">&#8377;499</span>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" style="animation-delay:0.2s">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" alt="Smoky Arrabbiata" />
+          <span class="card-badge">Bestseller</span>
+        </div>
+        <div class="card-body">
+          <h3>Smoky Arrabbiata</h3>
+          <p>Penne in a bold tomato-chilli sauce with roasted garlic and parmesan shavings.</p>
+          <div class="card-footer">
+            <span class="price">&#8377;389</span>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" style="animation-delay:0.3s">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Mango Burrata Bowl" />
+        </div>
+        <div class="card-body">
+          <h3>Mango Burrata Bowl</h3>
+          <p>Creamy burrata, ripe mango, micro herbs, candied walnuts, citrus dressing.</p>
+          <div class="card-footer">
+            <span class="price">&#8377;349</span>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" style="animation-delay:0.4s">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Saffron Panna Cotta" />
+          <span class="card-badge">New</span>
+        </div>
+        <div class="card-body">
+          <h3>Saffron Panna Cotta</h3>
+          <p>Silky cream dessert infused with saffron, rose water, and pistachio crumble.</p>
+          <div class="card-footer">
+            <span class="price">&#8377;249</span>
+            <button class="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-section">
+      <div class="about-visual">
+        <div class="about-blob">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=80" alt="Our Chef" />
+        </div>
+        <div class="about-sticker"><strong>8+</strong> years of fire</div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Cooked with Heart,<br>Served with Soul</h2>
+        <p class="section-sub">CraveIn was born from a grandmother's kitchen in Old Delhi — where recipes were never written down but always remembered through taste.</p>
+        <ul class="feature-list">
+          <li>
+            <div class="feature-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+            <span>Farm-to-table sourcing from local farmers every morning.</span>
+          </li>
+          <li>
+            <div class="feature-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <span>Traditional clay ovens and wood-fire techniques, no shortcuts.</span>
+          </li>
+          <li>
+            <div class="feature-icon"><i class="fa-solid fa-recycle"></i></div>
+            <span>Zero food waste policy — we compost, reuse, and respect.</span>
+          </li>
+          <li>
+            <div class="feature-icon"><i class="fa-solid fa-people-roof"></i></div>
+            <span>Family-run for 8 years, 3 generations of flavour-makers.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="testimonials" id="reviews">
+    <span class="section-tag" style="color:var(--amber)">What People Say</span>
+    <h2 class="section-title">Real Reviews, Real Cravings</h2>
+    <p class="section-sub">Don't take our word for it — here's what our regulars have to say.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"The Truffle Margherita is something else. I've tried 20+ restaurants in Delhi — nothing hits like CraveIn's wood-fired base."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">PM</div>
+          <div>
+            <div class="reviewer-name">Priya Malhotra</div>
+            <div class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> South Delhi</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Brought my family here for a birthday dinner. The ambiance, the food, the service — absolutely flawless. Will come back every month."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">RS</div>
+          <div>
+            <div class="reviewer-name">Rohan Sharma</div>
+            <div class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Noida</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+        <p class="review-text">"Saffron Panna Cotta deserves its own award. Honestly the most unique dessert I've had in years. Ethereal!"</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">SK</div>
+          <div>
+            <div class="reviewer-name">Sneha Kapoor</div>
+            <div class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Gurgaon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="reserve">
+    <h2>Reserve Your Table Tonight</h2>
+    <p><i class="fa-solid fa-candle-holder" style="display:none"></i> Walk-ins welcome, but reservations get the best seats in the house.</p>
+    <div class="cta-form">
+      <input type="text" placeholder="Your Name" />
+      <input type="tel" placeholder="Phone Number" />
+      <button type="button">Book Now <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo"><i class="fa-solid fa-fire"></i> CraveIn</div>
+    <p>&copy; 2026 CraveIn. Made with <i class="fa-solid fa-heart"></i> in India.</p>
+    <div class="footer-links">
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+      <a href="#">Privacy</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+    
+</body>
+</html>
