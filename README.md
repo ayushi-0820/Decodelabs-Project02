@@ -47,7 +47,9 @@ The theme is a fictional Delhi-based restaurant with sections for menu, about, r
 
 ```
 cravein/
-└── index.html      # Single file — all HTML, CSS, JS included
+└── index.html
+└── style.css
+└── script.js          
 ```
 
 ---
@@ -108,23 +110,14 @@ open index.html
 # OR just double-click the file in your file explorer
 ```
 
-No build step needed — it's a single HTML file.
+No build step needed.
 
 ---
 
-## Screenshots
-
-> Desktop and mobile views available at the live demo link above.
-
----
+-
 
 ## Author
 
-**Aishi** — BCA Student, Delhi University
+**Ayushi**
 Internship Project @ DecodeLabs | Batch 2026
 
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
